@@ -1,0 +1,11 @@
+venv/
+.env
+*.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+uploads/
+archive.zip
+Tongue Dataset/
+*.keras
+paper_figs/
